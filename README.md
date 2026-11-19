@@ -6,13 +6,6 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Rust-F4F4F6?labelColor=17171A&logo=rust&logoColor=17171A" alt="Rust">
-  <img src="https://img.shields.io/badge/C++-F4F4F6?logo=cplusplus&logoColor=17171A" alt="C++">
-  <img src="https://img.shields.io/badge/JavaScript-F4F4F6?logo=javascript&logoColor=17171A" alt="JavaScript">
-  <img src="https://img.shields.io/badge/ESP32-F4F4F6?logo=espressif&logoColor=17171A" alt="ESP32">
-</p>
-
-<p align="center">
   <a href="https://github.com/zqqqqx/cutline">
     <img src="https://raw.githubusercontent.com/zqqqqx/cutline/HEAD/docs/brand/banner.svg" alt="Cutline – the open video editor for creators" width="100%">
   </a>
