@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://github.com/zqqqqx/cutline">
-    <img src="https://raw.githubusercontent.com/zqqqqx/cutline/HEAD/docs/brand/banner.svg" alt="Cutline – the open video editor for creators" width="100%">
+    <img src="https://raw.githubusercontent.com/zqqqqx/elapse/HEAD/docs/brand/banner.svg" alt="Cutline – the open video editor for creators" width="100%">
   </a>
 </p>
 
