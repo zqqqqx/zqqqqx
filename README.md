@@ -20,9 +20,10 @@
       <img src="https://img.shields.io/badge/Rust-Windows%20%7C%20Linux-F4F4F6?labelColor=17171A" alt="Rust, Windows and Linux">
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/zqqqqx/pixel-buddy">Pixel Buddy</a></h3>
-      A little robot with big animated eyes and a voice, for the ESP32-S3.<br><br>
-      <img src="https://img.shields.io/badge/C++-ESP32--S3-F4F4F6?labelColor=17171A" alt="C++, ESP32-S3">
+      <h3><a href="https://github.com/zqqqqx/lock-for-bruce">lock-for-bruce</a></h3>
+      PIN lock screen for the Bruce firmware, with a shuffled numpad and retry delay.<br><br>
+      <img src="https://img.shields.io/github/stars/zqqqqx/lock-for-bruce?label=stars&color=F4F4F6&labelColor=17171A" alt="Stars">
+      <img src="https://img.shields.io/badge/JavaScript-Bruce-F4F4F6?labelColor=17171A" alt="JavaScript, Bruce">
     </td>
   </tr>
   <tr>
@@ -32,11 +33,11 @@
       <img src="https://img.shields.io/github/v/release/zqqqqx/whatnot-multistream?label=release&color=F4F4F6&labelColor=17171A" alt="Latest release">
       <img src="https://img.shields.io/badge/JavaScript-Windows%20%7C%20Linux-F4F4F6?labelColor=17171A" alt="JavaScript, Windows and Linux">
     </td>
-    <td width="50%" valign="top">
+    <!-- <td width="50%" valign="top">
       <h3><a href="https://github.com/zqqqqx/lock-for-bruce">lock-for-bruce</a></h3>
       PIN lock screen for the Bruce firmware, with a shuffled numpad and retry delay.<br><br>
       <img src="https://img.shields.io/github/stars/zqqqqx/lock-for-bruce?label=stars&color=F4F4F6&labelColor=17171A" alt="Stars">
       <img src="https://img.shields.io/badge/JavaScript-Bruce-F4F4F6?labelColor=17171A" alt="JavaScript, Bruce">
-    </td>
+    </td> -->
   </tr>
 </table>
