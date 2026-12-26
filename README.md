@@ -16,9 +16,9 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/zqqqqx/cutline">Cutline</a></h3>
+      <h3><a href="https://github.com/zqqqqx/elapse">Elapse</a></h3>
       The open video editor for creators: easy to use, fast, entirely on your machine.<br><br>
-      <img src="https://img.shields.io/github/v/release/zqqqqx/cutline?label=release&color=F4F4F6&labelColor=17171A" alt="Latest release">
+      <img src="https://img.shields.io/github/v/release/zqqqqx/elapse?label=release&color=F4F4F6&labelColor=17171A" alt="Latest release">
       <img src="https://img.shields.io/badge/Rust-Windows%20%7C%20Linux-F4F4F6?labelColor=17171A" alt="Rust, Windows and Linux">
     </td>
     <td width="50%" valign="top">
