@@ -1,5 +1,3 @@
-<h1 align="center">Zero</h1>
-
 <p align="center">
   <b>Open software that runs on your own machine.</b><br>
   Desktop apps, firmware and small tools, built in Germany.
